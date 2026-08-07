@@ -26,8 +26,8 @@ A simple counter application built using HTML, CSS, and JavaScript.
 
 ## Screenshot
 
-![Counter App](<img width="855" height="765" alt="counterApp" src="https://github.com/user-attachments/assets/60d42de1-983e-4b5e-858d-3640e3de6130" />
-)
+<img width="855" height="765" alt="counterApp" src="https://github.com/user-attachments/assets/61a91f51-6c9c-46fc-9434-8d75abcb7003" />
+
 
 ## Future Improvements
 
